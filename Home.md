@@ -71,7 +71,7 @@ Welcome to the PythonScrapper wiki!
 
 #### 12. 이제 beautifulsoup 패키지를 설치해야 합니다. 그 전에 pip 라는 것을 업그레이드를 먼저 해 줍니다.
 
-파란 창에 이제 ```>>>``` 가 사라지고 PS C:\Users\[USER_NAME] 이 떠있을 것입니다. <br>
+파란 창에 이제 ```>>>``` 가 사라지고 ```PS C:\Users\[USER_NAME]``` 이 떠있을 것입니다. <br>
 그 상태에서 ```python -m pip install --upgrade``` 를 입력하고 엔터를 누릅니다. <br>
 알아서 무언가 진행이 다 될때까지 기다립니다.
 
