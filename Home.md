@@ -63,7 +63,7 @@ Welcome to the PythonScrapper wiki!
 
 #### 10. 그 파란창에 다음과 같이 python을 입력하고 엔터를 눌렀을 때 아래의 사진과 비슷하게 나오면 일단 성공입니다.
 
-<img src="https://github.com/MrKwon/PythonScrapper/blob/master/.gitignore/9.png" width="60%">
+<img src="https://github.com/MrKwon/PythonScrapper/blob/master/.gitignore/9.png" width="80%">
 
 위 사진에는 3.6.2로 나오는데 앞선 과정을 그대로 따라하면 3.7.0이 나와야 합니다.
 
@@ -78,6 +78,8 @@ Welcome to the PythonScrapper wiki!
 ### 13. 이제 beatifulsoup 패키지를 설치할 차례입니다. 아래와 같이
 
 ```python -m pip install beautifulsoup4``` 를 입력하고 엔터를 누르면 또 12번 과정과 같이 콘솔창이 알아서 무언가를 합니다.<br>
-기다리고 완료가 되면 드디어 사용할 준비를 모두 마치게 되었습니다.
+저는 이미 설치가 되어있어 약간 다르게 나옵니다. 기다리고 완료가 되면 드디어 사용할 준비를 모두 마치게 되었습니다.
 
-<img src="https://github.com/MrKwon/PythonScrapper/blob/master/.gitignore/10.png" width="60%">
+<img src="https://github.com/MrKwon/PythonScrapper/blob/master/.gitignore/11.png" width="80%">
+
+### 14. [여기](https://github.com/MrKwon/PythonScrapper/blob/master/.gitignore/Scrapper.py) 에 있는 코드를 실행하면 됩니다.
