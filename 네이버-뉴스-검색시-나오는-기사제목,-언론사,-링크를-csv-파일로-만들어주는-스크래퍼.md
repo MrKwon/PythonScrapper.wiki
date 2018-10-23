@@ -1,6 +1,3 @@
-Welcome to the PythonScrapper wiki!
-
-### 네이버 뉴스 검색시 나오는 기사제목, 언론사, 링크를 csv 파일로 만들어주는 스크래퍼
 
 이용한 package
 1. [beautifulsoup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
