@@ -79,4 +79,4 @@
 
 <img src="https://github.com/MrKwon/PythonScrapper/blob/master/img/11.png" width="100%">
 
-### 14. [여기](https://github.com/MrKwon/PythonScrapper/blob/master/img/Scrapper.py) 에 있는 코드를 실행하면 됩니다.
+### 14. [여기](https://github.com/MrKwon/PythonScrapper/blob/master/Scrapper.py) 에 있는 코드를 실행하면 됩니다.
